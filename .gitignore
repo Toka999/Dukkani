@@ -1,0 +1,63 @@
+# ==========================================
+# 1. ENVIRONMENT VARIABLES & SECRETS (CRITICAL)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets.*
+config.local.*
+
+# ==========================================
+# 2. DATABASE DUMPS, BACKUPS & LOCAL DATA
+# ==========================================
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+pgdata/
+postgres-data/
+# Uncomment the line below ONLY if your seed file contains real user/customer PII
+# 02_seed.sql
+
+# ==========================================
+# 3. DEPENDENCIES & BUILD OUTPUTS
+# ==========================================
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# ==========================================
+# 4. IDE, OS & LOG FILES
+# ==========================================
+# VS Code (keep .vscode/extensions.json if desired, ignore personal settings)
+.vscode/*
+!.vscode/extensions.json
+
+# JetBrains / DataGrip / DBeaver
+.idea/
+.dbeaver/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log

@@ -1,0 +1,54 @@
+dukkani/
+├── .env.example                 # Template for DB_URL, PORT, CORS_ORIGIN
+├── .gitignore
+├── database/
+│   ├── 01_schema.sql            # Tables, ENUMs, PK/FK, CHECK constraints, Indexes
+│   └── 02_seed.sql              # Sample Dukkani products, materials, customers & orders
+├── backend/                     # JavaScript (ESM "type": "module" or CommonJS)
+│   ├── src/
+│   │   ├── config/
+│   │   │   ├── env.js           # Zod-validated environment variables
+│   │   │   └── db.js            # pg.Pool setup + query & transaction helpers
+│   │   ├── middlewares/
+│   │   │   ├── errorHandler.js  # Centralized Express error formatter
+│   │   │   └── validate.js      # Zod request body/params validation middleware
+│   │   ├── modules/
+│   │   │   ├── customers/
+│   │   │   │   ├── customer.schema.js       # Zod validation schemas
+│   │   │   │   ├── customer.repository.js   # Pure Raw SQL
+│   │   │   │   ├── customer.service.js      # Find-or-create business logic
+│   │   │   │   ├── customer.controller.js   # Req/Res handling
+│   │   │   │   └── customer.routes.js
+│   │   │   ├── products/        # .schema.js, .repository.js, .service.js, .controller.js, .routes.js
+│   │   │   ├── inventory/       # .schema.js, .repository.js, .service.js, .controller.js, .routes.js
+│   │   │   ├── orders/          # .schema.js, .repository.js, .service.js, .controller.js, .routes.js
+│   │   │   └── analytics/       # .schema.js, .repository.js, .service.js, .controller.js, .routes.js
+│   │   ├── routes/
+│   │   │   └── index.js         # Aggregates all /api/* module routers
+│   │   ├── app.js               # Express app, CORS, JSON parser, global error handler
+│   │   └── server.js            # Server bootstrap & graceful DB pool shutdown
+│   └── package.json             # No tsconfig.json needed; add "type": "module" for clean ES imports
+└── frontend/                    # TypeScript (React + Vite + Tailwind)
+    ├── src/
+    │   ├── api/
+    │   │   ├── client.ts        # Typed Fetch/Axios wrapper with baseURL
+    │   │   ├── orders.api.ts
+    │   │   ├── products.api.ts
+    │   │   ├── inventory.api.ts
+    │   │   ├── customers.api.ts
+    │   │   └── analytics.api.ts
+    │   ├── types/
+    │   │   └── index.ts         # Shared TypeScript interfaces & ENUMs for API contracts
+    │   ├── components/
+    │   │   ├── layout/          # Sidebar, Navbar, PageContainer
+    │   │   └── ui/              # Badges (status/low-stock), Modals, Tables
+    │   ├── pages/
+    │   │   ├── Dashboard.tsx    # KPIs, Upcoming Deliveries, Low-Stock Alerts
+    │   │   ├── Orders.tsx       # Order list, status transitions, quick DM order form
+    │   │   ├── Products.tsx     # Catalog + BOM/recipe material mapping
+    │   │   ├── Inventory.tsx    # Stock levels & restock actions
+    │   │   └── Customers.tsx    # Social handles & order history
+    │   ├── App.tsx
+    │   └── main.tsx
+    ├── package.json
+    └── tsconfig.json

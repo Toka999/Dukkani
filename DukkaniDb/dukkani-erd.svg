@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 1340" width="1140" height="1340" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" role="img" aria-label="Dukkani database ERD" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#17222e" stroke-width="1"/></pattern></defs>
+<rect width="1140" height="1340" fill="#0a1018"/><rect width="1140" height="1340" fill="url(#g)"/>
+<text x="570" y="66" text-anchor="middle" font-size="36" font-weight="800" fill="#ffffff">DUKKANI (دُكّاني) — DATABASE ERD</text>
+<text x="570" y="102" text-anchor="middle" font-size="19" letter-spacing="1" fill="#8a9bb0">MULTI-TENANT SOCIAL COMMERCE SCHEMA</text>
+<path d="M430 250L190 250L190 380" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M421.0 241.0L421.0 259.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M414.0 241.0L414.0 259.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M190.0 366.0L199.0 380.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M190.0 366.0L181.0 380.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="190.0" cy="359.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M710 230L950 230L950 340" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M719.0 239.0L719.0 221.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M726.0 239.0L726.0 221.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M950.0 326.0L959.0 340.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M950.0 326.0L941.0 340.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="950.0" cy="319.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M710 390L755 390L755 900L800 900" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M719.0 399.0L719.0 381.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M726.0 399.0L726.0 381.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M786.0 900.0L800.0 891.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M786.0 900.0L800.0 909.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="779.0" cy="900.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M570 460L570 580" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M561.0 469.0L579.0 469.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M561.0 476.0L579.0 476.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M570.0 566.0L579.0 580.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M570.0 566.0L561.0 580.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="570.0" cy="559.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M950 688L950 780" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M941.0 697.0L959.0 697.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M941.0 704.0L959.0 704.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M950.0 766.0L959.0 780.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M950.0 766.0L941.0 780.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="950.0" cy="759.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M190 690L190 810" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M181.0 699.0L199.0 699.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M181.0 706.0L199.0 706.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M190.0 796.0L199.0 810.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M190.0 796.0L181.0 810.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="190.0" cy="789.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M430 700L385 700L385 900L340 900" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M421.0 691.0L421.0 709.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M414.0 691.0L414.0 709.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M354.0 900.0L340.0 909.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M354.0 900.0L340.0 891.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="361.0" cy="900.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M570 852L570 1060" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M561.0 861.0L579.0 861.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M561.0 868.0L579.0 868.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M570.0 1046.0L579.0 1060.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M570.0 1046.0L561.0 1060.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<circle cx="570.0" cy="1039.0" r="6" fill="#0a1018" stroke="#22b8d6" stroke-width="2"/>
+<path d="M950 1166L950 1215L710 1215" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M941.0 1175.0L959.0 1175.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M941.0 1182.0L959.0 1182.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M724.0 1215.0L710.0 1224.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M724.0 1215.0L710.0 1206.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<path d="M731.0 1224.0L731.0 1206.0" stroke="#22b8d6" stroke-width="2" fill="none"/>
+<rect x="251.2" y="237" width="67.6" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="285" y="255" text-anchor="middle" font-size="14" fill="#c7d5e3">tracks</text>
+<rect x="832.6" y="217" width="44.8" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="855" y="235" text-anchor="middle" font-size="14" fill="#c7d5e3">has</text>
+<rect x="717.4" y="507" width="75.19999999999999" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="755" y="525" text-anchor="middle" font-size="14" fill="#c7d5e3">manages</text>
+<rect x="543.8" y="507" width="52.4" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="570" y="525" text-anchor="middle" font-size="14" fill="#c7d5e3">owns</text>
+<rect x="916.2" y="721" width="67.6" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="950" y="739" text-anchor="middle" font-size="14" fill="#c7d5e3">places</text>
+<rect x="152.4" y="737" width="75.19999999999999" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="190" y="755" text-anchor="middle" font-size="14" fill="#c7d5e3">used in</text>
+<rect x="343.6" y="767" width="82.8" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="385" y="785" text-anchor="middle" font-size="14" fill="#c7d5e3">requires</text>
+<rect x="517.2" y="943" width="105.6" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="570" y="961" text-anchor="middle" font-size="14" fill="#c7d5e3">included in</text>
+<rect x="798.6" y="1202" width="82.8" height="26" rx="5" fill="#132232" stroke="#2b4459"/><text x="840" y="1220" text-anchor="middle" font-size="14" fill="#c7d5e3">contains</text>
+<rect x="430" y="150" width="280" height="310" rx="8" fill="#0f1a26"/>
+<path d="M430 194V158Q430 150 438 150H702Q710 150 710 158V194Z" fill="#06384a"/>
+<text x="570.0" y="178" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">STORES</text>
+<path d="M430 194H710" stroke="#1d7f99"/>
+<text x="443" y="218" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="672" y="203" width="28" height="20" rx="4" fill="#eab54a"/><text x="686" y="217" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="664" y="218" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M430 232H710" stroke="#1c2c3c"/>
+<text x="443" y="256" font-size="14.5" fill="#e3ebf3">store_name</text>
+<rect x="672" y="241" width="28" height="20" rx="4" fill="#eab54a"/><text x="686" y="255" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">UK</text>
+<text x="664" y="256" text-anchor="end" font-size="13.5" fill="#4fb6d1">text</text>
+<path d="M430 270H710" stroke="#1c2c3c"/>
+<text x="443" y="294" font-size="14.5" fill="#e3ebf3">store_owner_name</text>
+<text x="698" y="294" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M430 308H710" stroke="#1c2c3c"/>
+<text x="443" y="332" font-size="14.5" fill="#e3ebf3">email</text>
+<rect x="672" y="317" width="28" height="20" rx="4" fill="#eab54a"/><text x="686" y="331" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">UK</text>
+<text x="664" y="332" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M430 346H710" stroke="#1c2c3c"/>
+<text x="443" y="370" font-size="14.5" fill="#e3ebf3">owner_password</text>
+<text x="698" y="370" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M430 384H710" stroke="#1c2c3c"/>
+<text x="443" y="408" font-size="14.5" fill="#e3ebf3">phone</text>
+<rect x="672" y="393" width="28" height="20" rx="4" fill="#eab54a"/><text x="686" y="407" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">UK</text>
+<text x="664" y="408" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M430 422H710" stroke="#1c2c3c"/>
+<text x="443" y="446" font-size="14.5" fill="#e3ebf3">created_at</text>
+<text x="698" y="446" text-anchor="end" font-size="13.5" fill="#4fb6d1">timestamptz</text>
+<rect x="430" y="150" width="280" height="310" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<rect x="40" y="380" width="300" height="310" rx="8" fill="#0f1a26"/>
+<path d="M40 424V388Q40 380 48 380H332Q340 380 340 388V424Z" fill="#06384a"/>
+<text x="190.0" y="408" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">INVENTORY_ITEMS</text>
+<path d="M40 424H340" stroke="#1d7f99"/>
+<text x="53" y="448" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="302" y="433" width="28" height="20" rx="4" fill="#eab54a"/><text x="316" y="447" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="294" y="448" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M40 462H340" stroke="#1c2c3c"/>
+<text x="53" y="486" font-size="14.5" fill="#e3ebf3">store_id</text>
+<rect x="302" y="471" width="28" height="20" rx="4" fill="#22c3e6"/><text x="316" y="485" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="294" y="486" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M40 500H340" stroke="#1c2c3c"/>
+<text x="53" y="524" font-size="14.5" fill="#e3ebf3">inventory_item_name</text>
+<text x="328" y="524" text-anchor="end" font-size="13.5" fill="#4fb6d1">text</text>
+<path d="M40 538H340" stroke="#1c2c3c"/>
+<text x="53" y="562" font-size="14.5" fill="#e3ebf3">price_per_unit</text>
+<text x="328" y="562" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<path d="M40 576H340" stroke="#1c2c3c"/>
+<text x="53" y="600" font-size="14.5" fill="#e3ebf3">measuring_unit</text>
+<text x="328" y="600" text-anchor="end" font-size="13.5" fill="#4fb6d1">measuring_unit</text>
+<path d="M40 614H340" stroke="#1c2c3c"/>
+<text x="53" y="638" font-size="14.5" fill="#e3ebf3">quantity_in_stock</text>
+<text x="328" y="638" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<path d="M40 652H340" stroke="#1c2c3c"/>
+<text x="53" y="676" font-size="14.5" fill="#e3ebf3">reorder_level</text>
+<text x="328" y="676" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<rect x="40" y="380" width="300" height="310" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<rect x="800" y="340" width="300" height="348" rx="8" fill="#0f1a26"/>
+<path d="M800 384V348Q800 340 808 340H1092Q1100 340 1100 348V384Z" fill="#06384a"/>
+<text x="950.0" y="368" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">CUSTOMERS</text>
+<path d="M800 384H1100" stroke="#1d7f99"/>
+<text x="813" y="408" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="1062" y="393" width="28" height="20" rx="4" fill="#eab54a"/><text x="1076" y="407" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="1054" y="408" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M800 422H1100" stroke="#1c2c3c"/>
+<text x="813" y="446" font-size="14.5" fill="#e3ebf3">store_id</text>
+<rect x="1062" y="431" width="28" height="20" rx="4" fill="#22c3e6"/><text x="1076" y="445" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="1054" y="446" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M800 460H1100" stroke="#1c2c3c"/>
+<text x="813" y="484" font-size="14.5" fill="#e3ebf3">customer_name</text>
+<text x="1088" y="484" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M800 498H1100" stroke="#1c2c3c"/>
+<text x="813" y="522" font-size="14.5" fill="#e3ebf3">email</text>
+<text x="1088" y="522" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M800 536H1100" stroke="#1c2c3c"/>
+<text x="813" y="560" font-size="14.5" fill="#e3ebf3">phone</text>
+<text x="1088" y="560" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M800 574H1100" stroke="#1c2c3c"/>
+<text x="813" y="598" font-size="14.5" fill="#e3ebf3">delivery_address</text>
+<text x="1088" y="598" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<path d="M800 612H1100" stroke="#1c2c3c"/>
+<text x="813" y="636" font-size="14.5" fill="#e3ebf3">platform</text>
+<text x="1088" y="636" text-anchor="end" font-size="13.5" fill="#4fb6d1">order_platform</text>
+<path d="M800 650H1100" stroke="#1c2c3c"/>
+<text x="813" y="674" font-size="14.5" fill="#e3ebf3">social_account</text>
+<text x="1088" y="674" text-anchor="end" font-size="13.5" fill="#4fb6d1">varchar</text>
+<rect x="800" y="340" width="300" height="348" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<rect x="430" y="580" width="280" height="272" rx="8" fill="#0f1a26"/>
+<path d="M430 624V588Q430 580 438 580H702Q710 580 710 588V624Z" fill="#06384a"/>
+<text x="570.0" y="608" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">PRODUCTS</text>
+<path d="M430 624H710" stroke="#1d7f99"/>
+<text x="443" y="648" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="672" y="633" width="28" height="20" rx="4" fill="#eab54a"/><text x="686" y="647" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="664" y="648" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M430 662H710" stroke="#1c2c3c"/>
+<text x="443" y="686" font-size="14.5" fill="#e3ebf3">store_id</text>
+<rect x="672" y="671" width="28" height="20" rx="4" fill="#22c3e6"/><text x="686" y="685" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="664" y="686" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M430 700H710" stroke="#1c2c3c"/>
+<text x="443" y="724" font-size="14.5" fill="#e3ebf3">product_name</text>
+<text x="698" y="724" text-anchor="end" font-size="13.5" fill="#4fb6d1">text</text>
+<path d="M430 738H710" stroke="#1c2c3c"/>
+<text x="443" y="762" font-size="14.5" fill="#e3ebf3">price</text>
+<text x="698" y="762" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<path d="M430 776H710" stroke="#1c2c3c"/>
+<text x="443" y="800" font-size="14.5" fill="#e3ebf3">quantity_in_stock</text>
+<text x="698" y="800" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M430 814H710" stroke="#1c2c3c"/>
+<text x="443" y="838" font-size="14.5" fill="#e3ebf3">quantity_required</text>
+<text x="698" y="838" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<rect x="430" y="580" width="280" height="272" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<rect x="40" y="810" width="300" height="196" rx="8" fill="#0f1a26"/>
+<path d="M40 854V818Q40 810 48 810H332Q340 810 340 818V854Z" fill="#06384a"/>
+<text x="190.0" y="838" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">PRODUCTS_INGREDIENTS</text>
+<path d="M40 854H340" stroke="#1d7f99"/>
+<text x="53" y="878" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="302" y="863" width="28" height="20" rx="4" fill="#eab54a"/><text x="316" y="877" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="294" y="878" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M40 892H340" stroke="#1c2c3c"/>
+<text x="53" y="916" font-size="14.5" fill="#e3ebf3">inventory_item_id</text>
+<rect x="302" y="901" width="28" height="20" rx="4" fill="#22c3e6"/><text x="316" y="915" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="294" y="916" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M40 930H340" stroke="#1c2c3c"/>
+<text x="53" y="954" font-size="14.5" fill="#e3ebf3">product_id</text>
+<rect x="302" y="939" width="28" height="20" rx="4" fill="#22c3e6"/><text x="316" y="953" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="294" y="954" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M40 968H340" stroke="#1c2c3c"/>
+<text x="53" y="992" font-size="14.5" fill="#e3ebf3">quantity_needed</text>
+<text x="328" y="992" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<rect x="40" y="810" width="300" height="196" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<rect x="800" y="780" width="300" height="386" rx="8" fill="#0f1a26"/>
+<path d="M800 824V788Q800 780 808 780H1092Q1100 780 1100 788V824Z" fill="#06384a"/>
+<text x="950.0" y="808" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">ORDERS</text>
+<path d="M800 824H1100" stroke="#1d7f99"/>
+<text x="813" y="848" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="1062" y="833" width="28" height="20" rx="4" fill="#eab54a"/><text x="1076" y="847" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="1054" y="848" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M800 862H1100" stroke="#1c2c3c"/>
+<text x="813" y="886" font-size="14.5" fill="#e3ebf3">customer_id</text>
+<rect x="1062" y="871" width="28" height="20" rx="4" fill="#22c3e6"/><text x="1076" y="885" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="1054" y="886" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M800 900H1100" stroke="#1c2c3c"/>
+<text x="813" y="924" font-size="14.5" fill="#e3ebf3">store_id</text>
+<rect x="1062" y="909" width="28" height="20" rx="4" fill="#22c3e6"/><text x="1076" y="923" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="1054" y="924" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M800 938H1100" stroke="#1c2c3c"/>
+<text x="813" y="962" font-size="14.5" fill="#e3ebf3">delivery_status</text>
+<text x="1088" y="962" text-anchor="end" font-size="13.5" fill="#4fb6d1">delivery_status</text>
+<path d="M800 976H1100" stroke="#1c2c3c"/>
+<text x="813" y="1000" font-size="14.5" fill="#e3ebf3">payment_status</text>
+<text x="1088" y="1000" text-anchor="end" font-size="13.5" fill="#4fb6d1">paid</text>
+<path d="M800 1014H1100" stroke="#1c2c3c"/>
+<text x="813" y="1038" font-size="14.5" fill="#e3ebf3">checkout_cost</text>
+<text x="1088" y="1038" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<path d="M800 1052H1100" stroke="#1c2c3c"/>
+<text x="813" y="1076" font-size="14.5" fill="#e3ebf3">created_at</text>
+<text x="1088" y="1076" text-anchor="end" font-size="13.5" fill="#4fb6d1">timestamptz</text>
+<path d="M800 1090H1100" stroke="#1c2c3c"/>
+<text x="813" y="1114" font-size="14.5" fill="#e3ebf3">delivery_date</text>
+<text x="1088" y="1114" text-anchor="end" font-size="13.5" fill="#4fb6d1">timestamptz</text>
+<path d="M800 1128H1100" stroke="#1c2c3c"/>
+<text x="813" y="1152" font-size="14.5" fill="#e3ebf3">chat_notes</text>
+<text x="1088" y="1152" text-anchor="end" font-size="13.5" fill="#4fb6d1">text</text>
+<rect x="800" y="780" width="300" height="386" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<rect x="430" y="1060" width="280" height="234" rx="8" fill="#0f1a26"/>
+<path d="M430 1104V1068Q430 1060 438 1060H702Q710 1060 710 1068V1104Z" fill="#06384a"/>
+<text x="570.0" y="1088" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">ORDER_ITEMS</text>
+<path d="M430 1104H710" stroke="#1d7f99"/>
+<text x="443" y="1128" font-size="14.5" fill="#e3ebf3">id</text>
+<rect x="672" y="1113" width="28" height="20" rx="4" fill="#eab54a"/><text x="686" y="1127" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">PK</text>
+<text x="664" y="1128" text-anchor="end" font-size="13.5" fill="#4fb6d1">serial</text>
+<path d="M430 1142H710" stroke="#1c2c3c"/>
+<text x="443" y="1166" font-size="14.5" fill="#e3ebf3">order_id</text>
+<rect x="672" y="1151" width="28" height="20" rx="4" fill="#22c3e6"/><text x="686" y="1165" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="664" y="1166" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M430 1180H710" stroke="#1c2c3c"/>
+<text x="443" y="1204" font-size="14.5" fill="#e3ebf3">product_id</text>
+<rect x="672" y="1189" width="28" height="20" rx="4" fill="#22c3e6"/><text x="686" y="1203" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0a1018">FK</text>
+<text x="664" y="1204" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M430 1218H710" stroke="#1c2c3c"/>
+<text x="443" y="1242" font-size="14.5" fill="#e3ebf3">quantity</text>
+<text x="698" y="1242" text-anchor="end" font-size="13.5" fill="#4fb6d1">int</text>
+<path d="M430 1256H710" stroke="#1c2c3c"/>
+<text x="443" y="1280" font-size="14.5" fill="#e3ebf3">unit_price</text>
+<text x="698" y="1280" text-anchor="end" font-size="13.5" fill="#4fb6d1">numeric</text>
+<rect x="430" y="1060" width="280" height="234" rx="8" fill="none" stroke="#1d7f99" stroke-width="1.5"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNGMyYWE5Yi05YTJhLTRiMTAtYTNlNi0wNzBkMzVmNGY0YTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGG721Gkr+sorhlnMontZT0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyZGRkYjIxZC0yNjE5LTRiY2QtYjhlNi0wYjVhNDNiYzNiNWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5DJKBKlfWwXVVNmhV12QsQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggauQcC3qWxTtsmichG+3IcQQXRC0tEpmfKW47GoeQTFykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAGOZ3CAyoeAeX0GLpFn3o0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMETiGoxNcAsxHqAiBfvU9pndhRiK3TyksasOHahx+oRZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GVYOZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE0YzJhYTliLTlhMmEtNGIxMC1hM2U2LTA3MGQzNWY0ZjRhNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBmZjg3NDYwLWYzMGUtNGNhNC04ODZlLTYwOTQ2ZGUyYjU1ZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBq5BwLepbFO2yaJyEb7chxBBdELS0SmZ8pbjsah5BMXKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggrER2Jfo3PnUi8NBhH1gUkjXv3fCoecgsraX7W1st5c2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggqIv1Dg55O6Pb+nzbu698VhkGg357eT6Avk+uFKAFop10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKLVwGRu6VB3WGr7bshKhgkM1aHzZQLpxGCB74HmAzWoq9CIaJfOFuKLJKzaEkZYnRuXJNqVIVOkSLtO5dJpY9o=</c2pa:manifest></metadata></svg>
