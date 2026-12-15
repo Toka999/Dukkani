@@ -1,6 +1,6 @@
-import { express } from "express"
+import express  from "express"
 const app=express();
-const route=app.router();
+app.use(express.json());
 
 
-export default route; 
+export default app; 

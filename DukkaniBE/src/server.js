@@ -1,10 +1,11 @@
 import 'dotenv/config';
 import pool from "./config/db.js";
-import express from "express";
+import app from "./app.js";
 
 
-const app=express();
-app.use(express.json());
+
+
+
 
 
 async function DB_connection(){
@@ -15,9 +16,12 @@ async function DB_connection(){
         console.error('❌ Database connection failed:', error.message);
     }
 };
-
 await DB_connection();
 
 app.listen(process.env.SERVER_PORT || 3000,()=>{
-    console.log (`Express is listening on port ${process.env.SERVER_PORT||3000}`)
-})
+  try { 
+    console.log (`✅ Express is listening on port ${process.env.SERVER_PORT||3000}`);
+    }catch(error){
+        console.log (`❌ Express is not listening ${error}`);
+    }
+});
