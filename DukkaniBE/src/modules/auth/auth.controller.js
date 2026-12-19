@@ -37,7 +37,7 @@ export async function userRegister (req,res,next){
         if(!result||result===null) return next(new AppError(400,"client data input error"));
         if(result.code==='23505') {
             const value=result.detail;
-            return next(new AppError(400,`value ${value} `));
+            return next(new AppError(409,`value ${value} `));
         }
         return res.status(201).json({message:"registration succeeded",user:result});
     }catch(error){
