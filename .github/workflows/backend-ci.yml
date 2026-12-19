@@ -20,9 +20,9 @@ jobs:
       postgres:
         image: postgres:16
         env:
-          POSTGRES_USER: postgres
-          POSTGRES_PASSWORD: password
-          POSTGRES_DB: dukkani_test
+          POSTGRES_USER: ${{ secrets.DB_USER}}
+          POSTGRES_PASSWORD: ${{ secrets.DB_PASSWORD }}
+          POSTGRES_DB: ${{ secrets.DB_NAME }}
         ports:
           - 5432:5432
         options: >-
@@ -40,7 +40,7 @@ jobs:
 
       - name: Run DB Migrations
         env:
-          PGPASSWORD: password
+          PGPASSWORD: ${{ secrets.PG_PASSWORD }}
         run: |
           for file in DukkaniDb/*.sql; do
             echo "Running $file"
@@ -54,7 +54,7 @@ jobs:
       - name: Run Backend Tests
         working-directory: ./DukkaniBE
         env:
-          DATABASE_URL: postgres://postgres:password@localhost:5432/dukkani_test
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
           ENV: test
           PORT: 3000
         run: |
